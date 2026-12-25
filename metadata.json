@@ -1,0 +1,6 @@
+{
+  "name": "LocalBiz NFC Showcase",
+  "description": "Interactive multi-industry local business website demo with NFC tap simulation, promo spinner, guest Wi-Fi modal, live search, wishlist drawer, and AUD pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
